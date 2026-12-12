@@ -1,11 +1,18 @@
-<% content_for :title, "New account" %>
 
-<h1>New account</h1>
+<% content_for :title, "New Account" %>
 
-<%= render "form", account: @account %>
+<div class="new-account-page">
 
-<br>
+  <div class="new-account-header">
+    <p>MANAGEMENT SYSTEM</p>
+    <h1>Create New Account</h1>
+    <span>新しいアカウントを登録します。</span>
+  </div>
 
-<div>
-  <%= link_to "Back to accounts", accounts_path %>
+  <%= render "form", account: @account %>
+
+  <div class="back-link">
+    <%= link_to "← Back to Accounts", accounts_path %>
+  </div>
+
 </div>

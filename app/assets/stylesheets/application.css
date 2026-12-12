@@ -1,10 +1,137 @@
-/*
- * This is a manifest file that'll be compiled into application.css.
- *
- * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
- * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
- * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
- * depending on specificity.
- *
- * Consider organizing styles into separate files for maintainability.
- */
+
+.account-form-card {
+  max-width: 550px;
+  margin: 40px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(30, 55, 85, 0.08);
+  border: 1px solid #e5edf5;
+}
+
+.form-heading {
+  margin-bottom: 30px;
+}
+
+.form-heading p {
+  color: #6595c9;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.form-heading h2 {
+  color: #17243b;
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.form-heading span {
+  color: #8491a5;
+  font-size: 13px;
+}
+
+.form-field {
+  margin-bottom: 22px;
+}
+
+.form-field label {
+  display: block;
+  color: #263d5e;
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 9px;
+}
+
+.form-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid #dce5ef;
+  border-radius: 10px;
+  font-size: 14px;
+  background: #f8fafd;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-field input:focus {
+  border-color: #579bd5;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(87, 155, 213, 0.12);
+}
+
+.form-submit input {
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  background: #263d5e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-submit input:hover {
+  background: #4b91cf;
+}
+
+.form-errors {
+  background: #fff1f1;
+  color: #c03939;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+/* 新規登録画面 */
+.new-account-page {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.new-account-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.new-account-header p {
+  color: #6595c9;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.new-account-header h1 {
+  color: #17243b;
+  font-size: 34px;
+  margin: 12px 0;
+}
+
+.new-account-header span {
+  color: #8491a5;
+  font-size: 14px;
+}
+
+/* 戻るリンク */
+.back-link {
+  max-width: 550px;
+  margin: 20px auto;
+}
+
+.back-link a {
+  color: #438bc7;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-link a:hover {
+  color: #17243b;
+}

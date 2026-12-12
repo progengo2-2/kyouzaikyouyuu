@@ -4,4 +4,5 @@ class Account < ApplicationRecord
   validates :num, presence: true
   validates :dep, presence: true
   validates :pass, presence: true
+  has_many :posts
 end

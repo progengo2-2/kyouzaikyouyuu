@@ -1,0 +1,18 @@
+<div class="home-container">
+  <div class="home-card">
+    <h2><%= @post.title %></h2>
+    <p><%= @post.description %></p>
+    <p>投稿者：<%= @post.account.name %></p>
+
+    <% if @post.file.attached? %>
+      <%= link_to "ダウンロード", download_post_path(@post) %>
+    <% end %>
+
+    <% if @post.account_id == @account.id %>
+      <%= link_to "編集", edit_post_path(@post) %>
+      <%= button_to "削除", post_path(@post), method: :delete %>
+    <% end %>
+
+    <%= link_to "投稿一覧へ戻る", posts_path %>
+  </div>
+</div>

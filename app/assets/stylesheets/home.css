@@ -1,0 +1,59 @@
+
+.home-container {
+  max-width: 760px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: sans-serif;
+  color: #14283f;
+}
+
+.home-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.home-header h1 {
+  color: #102d55;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.home-card {
+  background: #ffffff;
+  border: 1px solid #dce3eb;
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 24px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.home-label {
+  color: #356b96;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.home-card h2 {
+  font-size: 28px;
+  margin: 16px 0;
+}
+
+.profile-item {
+  margin-top: 20px;
+}
+
+.profile-value {
+  background: #f3f6fa;
+  border: 1px solid #dce3eb;
+  border-radius: 8px;
+  padding: 14px;
+  margin-top: 8px;
+}
+
+.post-item {
+  border: 1px solid #dce3eb;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 16px;
+}

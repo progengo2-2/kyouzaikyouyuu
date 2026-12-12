@@ -1,37 +1,48 @@
-<%= form_with(model: account) do |form| %>
-  <% if account.errors.any? %>
-    <div style="color: red">
-      <h2><%= pluralize(account.errors.count, "error") %> prohibited this account from being saved:</h2>
 
-      <ul>
-        <% account.errors.each do |error| %>
-          <li><%= error.full_message %></li>
-        <% end %>
-      </ul>
+<div class="account-form-card">
+
+  <div class="form-heading">
+    <p>ACCOUNT MANAGEMENT</p>
+    <h2>Account Details</h2>
+    <span>アカウント情報を入力してください。</span>
+  </div>
+
+  <%= form_with(model: account) do |form| %>
+
+    <% if account.errors.any? %>
+      <div class="form-errors">
+        <h3><%= pluralize(account.errors.count, "error") %> prohibited this account from being saved:</h3>
+        <ul>
+          <% account.errors.each do |error| %>
+            <li><%= error.full_message %></li>
+          <% end %>
+        </ul>
+      </div>
+    <% end %>
+
+    <div class="form-field">
+      <%= form.label :name, "Name（必須）" %>
+      <%= form.text_field :name, placeholder: "名前を入力してください", required: true %>
     </div>
+
+    <div class="form-field">
+      <%= form.label :num, "Number（必須）" %>
+      <%= form.text_field :num, placeholder: "番号を入力してください", required: true %>
+    </div>
+
+    <div class="form-field">
+      <%= form.label :dep, "Department（必須）" %>
+      <%= form.text_field :dep, placeholder: "部署を入力してください", required: true %>
+    </div>
+
+    <div class="form-field">
+      <%= form.label :pass, "Password（必須）" %>
+      <%= form.password_field :pass, placeholder: "パスワードを入力してください", required: true %>
+    </div>
+
+    <div class="form-submit">
+      <%= form.submit "Save Account" %>
+    </div>
+
   <% end %>
-
-  <div>
-    <%= form.label :name, style: "display: block" %>
-    <%= form.text_field :name %>
-  </div>
-
-  <div>
-    <%= form.label :num, style: "display: block" %>
-    <%= form.text_field :num %>
-  </div>
-
-  <div>
-    <%= form.label :dep, style: "display: block" %>
-    <%= form.text_field :dep %>
-  </div>
-
-  <div>
-    <%= form.label :pass, style: "display: block" %>
-    <%= form.text_field :pass %>
-  </div>
-
-  <div>
-    <%= form.submit %>
-  </div>
-<% end %>
+</div>

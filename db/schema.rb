@@ -18,6 +18,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_12_061256) do
     t.string "pass"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "password_digest"
   end
 
   create_table "active_storage_attachments", force: :cascade do |t|

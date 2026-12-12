@@ -1,0 +1,20 @@
+<div class="home-container">
+  <div class="home-card">
+    <span class="home-label">MATERIAL LIBRARY</span>
+    <h2>投稿一覧</h2>
+
+    <%= link_to "＋ 新規投稿", new_post_path %>
+
+    <% @posts.each do |post| %>
+      <div class="post-item">
+        <h3><%= link_to post.title, post_path(post) %></h3>
+        <p><%= post.description %></p>
+        <p>投稿者：<%= post.account.name %></p>
+
+        <% if post.file.attached? %>
+          <%= link_to "ダウンロード", download_post_path(post) %>
+        <% end %>
+      </div>
+    <% end %>
+  </div>
+</div>

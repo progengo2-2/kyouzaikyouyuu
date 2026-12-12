@@ -1,0 +1,29 @@
+<div class="home-card">
+  <span class="home-label">MATERIAL MANAGEMENT</span>
+  <h2>New Post</h2>
+  <p>共有する過去問や教材を登録してください。</p>
+
+  <%= form_with(model: post) do |form| %>
+
+    <div class="profile-item">
+      <%= form.label :title, "タイトル" %>
+      <%= form.text_field :title, required: true %>
+    </div>
+
+    <div class="profile-item">
+      <%= form.label :description, "教材の説明" %>
+      <%= form.text_area :description %>
+    </div>
+
+    <div class="profile-item">
+      <%= form.label :file, "教材ファイル" %>
+      <%= form.file_field :file,
+          accept: ".pdf,.png,.jpg,.jpeg" %>
+    </div>
+
+    <div class="profile-item">
+      <%= form.submit "投稿する" %>
+    </div>
+
+  <% end %>
+</div>

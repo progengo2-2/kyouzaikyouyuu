@@ -25,6 +25,8 @@ class AccountsController < ApplicationController
 
     respond_to do |format|
       if @account.save
+        reset_session
+session[:account_id] = @account.id
         format.html { redirect_to @account, notice: "Account was successfully created." }
         format.json { render :show, status: :created, location: @account }
       else

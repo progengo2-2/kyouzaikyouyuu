@@ -1,0 +1,25 @@
+
+<div class="account-form-card">
+
+  <div class="form-heading">
+    <p>ACCOUNT MANAGEMENT</p>
+    <h2>Welcome</h2>
+    <span>利用するメニューを選択してください。</span>
+  </div>
+
+  <div class="home-menu">
+
+    <div class="home-menu-item">
+      <h3>Login</h3>
+      <p>登録済みの方はこちら</p>
+      <%= link_to "Login", login_path, class: "home-button" %>
+    </div>
+
+    <div class="home-menu-item">
+      <h3>Create Account</h3>
+      <p>初めて利用する方はこちら</p>
+      <%= link_to "Create Account", new_account_path, class: "home-button" %>
+    </div>
+
+  </div>
+</div>

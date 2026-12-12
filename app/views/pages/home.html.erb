@@ -1,0 +1,54 @@
+
+<div class="home-container">
+
+  <header class="home-header">
+    <h1>KOSEN SHARE</h1>
+    <p>過去問・教材共有アプリ</p>
+  </header>
+
+  <section class="home-card">
+    <span class="home-label">ACCOUNT MANAGEMENT</span>
+    <h2>My Profile</h2>
+    <p>登録されているアカウント情報</p>
+
+    <div class="profile-item">
+      <strong>Name（名前）</strong>
+      <div class="profile-value">
+        <%= @account&.name || "未ログイン" %>
+      </div>
+    </div>
+
+    <div class="profile-item">
+      <strong>Number（学生番号）</strong>
+      <div class="profile-value">
+        <%= @account&.number || "未登録" %>
+      </div>
+    </div>
+
+    <div class="profile-item">
+      <strong>Department（学科）</strong>
+      <div class="profile-value">
+        <%= @account&.department || "未登録" %>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-card">
+    <span class="home-label">MATERIAL MANAGEMENT</span>
+    <h2>My Posts</h2>
+    <p>自分が投稿した過去問・教材</p>
+
+    <% if @posts.present? %>
+      <% @posts.each do |post| %>
+        <div class="post-item">
+          <strong><%= post.title %></strong>
+          <p><%= post.created_at.strftime("%Y/%m/%d") %></p>
+        </div>
+      <% end %>
+    <% else %>
+      <p class="post-item">まだ投稿がありません。</p>
+    <% end %>
+  </section>
+
+</div>
+
